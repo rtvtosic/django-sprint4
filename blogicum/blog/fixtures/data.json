@@ -1,0 +1,106 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "author_1",
+      "password": "pbkdf2_sha256$600000$dummy_salt$dummy_hash=",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "username": "author_2",
+      "password": "pbkdf2_sha256$600000$dummy_salt$dummy_hash=",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false
+    }
+  },
+  {
+    "model": "blog.location",
+    "pk": 1,
+    "fields": {
+      "name": "Москва",
+      "is_published": true,
+      "created_at": "2023-01-15T10:00:00Z"
+    }
+  },
+  {
+    "model": "blog.location",
+    "pk": 2,
+    "fields": {
+      "name": "Санкт-Петербург",
+      "is_published": true,
+      "created_at": "2023-02-20T12:30:00Z"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": {
+      "title": "Путешествия",
+      "description": "Истории из поездок по России и миру",
+      "slug": "travel",
+      "is_published": true,
+      "created_at": "2023-01-10T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": {
+      "title": "Гастрономия",
+      "description": "Обзоры ресторанов и рецепты",
+      "slug": "food",
+      "is_published": true,
+      "created_at": "2023-01-12T11:15:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "title": "Прогулка по Красной площади",
+      "text": "Сегодня я гулял по центру Москвы. Погода была отличная, а архитектура впечатляющая.",
+      "pub_date": "2023-05-01T14:00:00Z",
+      "author": 1,
+      "location": 1,
+      "category": 1,
+      "is_published": true,
+      "created_at": "2023-05-01T14:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "title": "Лучшие кофейни Питера",
+      "text": "Санкт-Петербург славится своим кофе. В этой подборке мои любимые места.",
+      "pub_date": "2023-05-05T18:30:00Z",
+      "author": 2,
+      "location": 2,
+      "category": 2,
+      "is_published": true,
+      "created_at": "2023-05-05T18:30:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "title": "Мысли о блогинге",
+      "text": "Пост без привязки к конкретной локации и категории, просто размышления.",
+      "pub_date": "2023-05-10T20:00:00Z",
+      "author": 1,
+      "location": null,
+      "category": null,
+      "is_published": false,
+      "created_at": "2023-05-10T20:00:00Z"
+    }
+  }
+]
